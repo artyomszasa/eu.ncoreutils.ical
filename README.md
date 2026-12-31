@@ -4,8 +4,6 @@ Tiny API for readinging ICAL files and parsing values.
 
 ## Features
 
-<!-- Short bullet list, e.g. streaming reader, low allocation, RFC 5545 coverage, no dependencies besides kotlin-stdlib. -->
-
 - low memory allocation
 - fair RFC 5545 coverage
 - no dedendencies (besides stdlib)
